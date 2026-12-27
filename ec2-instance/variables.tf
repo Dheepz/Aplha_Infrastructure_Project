@@ -3,7 +3,7 @@ variable "aws_region" {
     type = string
 }
 variable "instance_name" {
-  description = "this is for instance name"
+  description = "this is for instance name new thing"
   type        = string
 }
 variable "instancetype" {
